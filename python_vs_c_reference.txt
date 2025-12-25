@@ -1,0 +1,98 @@
+================================================================================
+PYTHON DATA STRUCTURES - REFERENCE FOR C PROGRAMMERS
+================================================================================
+
+1. LIST - Mutable (Like Dynamic Arrays in C)
+   - Syntax: ft_list = ["Hello", "World"]
+   - Can change elements: ft_list[1] = "New Value"
+   - Similar to C: array[1] = value;
+   - Methods: append(), remove(), pop(), insert()
+   - Example:
+     ft_list[0] = "Hi"  # Changes first element
+
+2. TUPLE - Immutable (Like const Arrays in C)
+   - Syntax: ft_tuple = ("Hello", "World")
+   - CANNOT change elements - must recreate entirely
+   - Similar to C: const int arr[] = {1, 2};
+   - To "modify": ft_tuple = ("New", "Tuple")
+   - Use when: data shouldn't change
+
+3. SET - Mutable, Unordered, No Duplicates (Like Hash Set)
+   - Syntax: ft_set = {"Hello", "World"}
+   - No indexing (no ft_set[0])
+   - Methods: add(), remove(), discard()
+   - No direct C equivalent - mathematical set concept
+   - Example:
+     ft_set.remove("Hello")  # Remove element
+     ft_set.add("Goodbye")   # Add element
+   - WARNING: Order not guaranteed!
+
+4. DICTIONARY - Mutable Key-Value Pairs (Like Hash Map/Struct)
+   - Syntax: ft_dict = {"key": "value", "name": "John"}
+   - Access by key: ft_dict["key"]
+   - Modify: ft_dict["key"] = "new value"
+   - Similar to: struct with named fields
+   - Methods: keys(), values(), items()
+   - Example:
+     ft_dict["Hello"] = "42Paris!"  # Change value for key
+
+================================================================================
+KEY PYTHON vs C DIFFERENCES
+================================================================================
+
+✓ No semicolons needed (newlines separate statements)
+✓ No main() function required (runs top to bottom)
+✓ No type declarations (dynamic typing)
+✓ Indentation matters (replaces {braces})
+✓ No pointers (references handled automatically)
+✓ Built-in print() function (no printf or includes needed)
+
+================================================================================
+BASIC SYNTAX COMPARISON
+================================================================================
+
+C:                              Python:
+----------------------------------------
+#include <stdio.h>             # No includes needed for basics
+int main() {                   # No main needed
+    printf("Hi\n");                print("Hi")
+    return 0;                      # No return needed
+}                              # No braces needed
+
+int x = 5;                     x = 5
+const int y = 10;              y = 10  # (use naming to show const)
+
+for(int i=0; i<10; i++) {      for i in range(10):
+    printf("%d\n", i);             print(i)
+}                              # Indentation instead of braces!
+
+if (x > 5) {                   if x > 5:
+    printf("Big");                 print("Big")
+}                              # No parentheses needed
+
+================================================================================
+RUNNING PYTHON
+================================================================================
+
+Method 1: Direct execution
+  python3 filename.py
+
+Method 2: Make executable
+  chmod +x filename.py
+  ./filename.py
+  (requires #!/usr/bin/env python3 at top)
+
+================================================================================
+TIPS FOR C PROGRAMMERS LEARNING PYTHON
+================================================================================
+
+1. Forget semicolons - Python will complain
+2. Use 4 spaces for indentation (not tabs)
+3. Variables don't need type declarations
+4. Strings use either 'single' or "double" quotes
+5. Lists start at index 0 (like arrays)
+6. Use len() to get length: len(my_list)
+7. Comments: # single line, """multi-line"""
+8. Everything is an object (even numbers!)
+
+================================================================================
